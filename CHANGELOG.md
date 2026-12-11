@@ -1,5 +1,11 @@
 # Changelog
 
+## WIP
+
+### Fixed
+
+- Fix Search component flipped icon overlapping the input text if combined with small or large Form modifiers
+
 ## 3.25.33 (December 10, 2026)
 
 ### Fixed
