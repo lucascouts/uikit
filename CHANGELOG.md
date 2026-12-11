@@ -1,5 +1,11 @@
 # Changelog
 
+## WIP
+
+### Fixed
+
+- Fix invalid `region` role on list content in Accordion and Nav components
+
 ## 3.25.33 (December 10, 2026)
 
 ### Fixed

@@ -160,8 +160,10 @@ export default {
                 'aria-disabled': !this.collapsible && activeItems.length < 2 && active,
             });
 
-            attr(content, { role: 'region', 'aria-labelledby': toggle.id });
-            if (isTag(content, 'ul')) {
+            // `region` is not an allowed role on `ul` elements (ARIA in HTML), use `group` instead
+            const isList = isTag(content, 'ul');
+            attr(content, { role: isList ? 'group' : 'region', 'aria-labelledby': toggle.id });
+            if (isList) {
                 attr(children(content), 'role', 'presentation');
             }
         }
