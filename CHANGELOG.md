@@ -1,5 +1,11 @@
 # Changelog
 
+## WIP
+
+### Fixed
+
+- Fix invisible class keep showing elements on hover if a link is clicked in Visibility component
+
 ## 3.25.33 (December 10, 2026)
 
 ### Fixed

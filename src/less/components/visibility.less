@@ -135,6 +135,8 @@
  * Note: `clip-path` doesn't work with hover for elements outside of the toggle box.
  */
 
+.uk-visible-toggle:not(:hover):not(:focus) .uk-invisible-hover:not(:focus-visible):not(:has(:focus-visible)),
+// Fallback for Safari 18.3 `:not(:has(...)) invalidation` bug. Remove when fixed.
 .uk-visible-toggle:not(:hover):not(:focus) .uk-invisible-hover:not(:focus-within) { opacity: 0 !important; }
 
 
