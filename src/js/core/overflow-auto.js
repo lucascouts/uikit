@@ -23,6 +23,13 @@ export default {
         content: ({ selContent }, $el) => $el.closest(selContent),
     },
 
+    connected() {
+        // Make the scrollable area focusable, so arrow keys scroll it after a click inside it
+        if (!this.$el.hasAttribute('tabindex')) {
+            this.$el.tabIndex = 0;
+        }
+    },
+
     observe: resize({
         target: ({ container, content }) => [container, content],
     }),

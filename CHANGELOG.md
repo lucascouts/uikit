@@ -1,5 +1,11 @@
 # Changelog
 
+## WIP
+
+### Fixed
+
+- Fix Overflow Auto component not scrollable with arrow keys after clicking inside it in Modal component
+
 ## 3.25.33 (December 10, 2026)
 
 ### Fixed
